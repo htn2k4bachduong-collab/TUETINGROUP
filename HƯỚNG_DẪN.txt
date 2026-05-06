@@ -1,0 +1,205 @@
+📌 HƯỚNG DẪN SETUP WEBSITE TUỆ TÍN GROUP
+
+================================================================================
+1. CHUẨN BỊ MÔITRUỜNG
+================================================================================
+
+BƯỚC 1: Cài đặt Node.js
+- Truy cập: https://nodejs.org/
+- Download: LTS version (18.x hoặc cao hơn)
+- Chạy installer, Follow hướng dẫn, Restart máy
+- Kiểm tra: Mở PowerShell gõ: node --version
+
+BƯỚC 2: Mở project folder
+- Mở PowerShell/Command Prompt
+- Gõ: cd c:\TUETINGROUP
+- Kiểm tra: gõ dir → phải thấy các folders như app, public, etc.
+
+================================================================================
+2. CÀI ĐẶT VÀ CHẠY
+================================================================================
+
+BƯỚC 1: Cài đặt dependencies
+gõ: npm install
+(chờ 2-3 phút)
+
+BƯỚC 2: Chạy development server
+gõ: npm run dev
+
+BƯỚC 3: Mở website
+- Mở browser (Chrome, Firefox, Edge, Safari)
+- Truy cập: http://localhost:3000
+- Website sẽ load với loading animation
+
+================================================================================
+3. TÀI LIỆU THAM KHẢO
+================================================================================
+
+Các file hướng dẫn đã tạo:
+
+📄 START_HERE.md
+   → File này, bắt đầu ở đây
+
+📄 QUICK_START.md
+   → Bắt đầu nhanh trong 5 phút
+
+📄 SETUP.md
+   → Hướng dẫn chi tiết step-by-step
+
+📄 README.md
+   → Documentation đầy đủ
+
+📄 PROJECT_SUMMARY.md
+   → Tổng quan về tất cả files
+
+================================================================================
+4. TÙỶ CHỈNH WEBSITE
+================================================================================
+
+Thay đổi nội dung:
+- Mở folder: c:\TUETINGROUP\app\components
+- Edit file: AboutSection.tsx, ServicesSection.tsx, ContactSection.tsx, etc.
+- Save → Browser tự động reload
+
+Thay đổi màu sắc:
+- Mở file: tailwind.config.ts
+- Tìm section: colors
+- Đổi hex values (ví dụ: #0ea5e9 → màu khác)
+- Save → Website cập nhật
+
+Thêm logo/images:
+- Đặt ảnh vào: public/ folder
+- Import trong component (xem VisionMissionValuesSection.tsx)
+
+================================================================================
+5. DEPLOY (LƯỚI LÊN INTERNET)
+================================================================================
+
+Cách nhanh nhất - Vercel:
+
+1. Push code lên GitHub
+   - Tạo repository trên github.com
+   - Push local code lên
+
+2. Đăng ký Vercel
+   - Truy cập: https://vercel.com
+   - Đăng ký với GitHub account
+   - Import project từ GitHub
+
+3. Deploy tự động
+   - Vercel sẽ build & deploy ngay
+   - Website sẽ có URL public!
+
+================================================================================
+6. WEBSITE CÓ GÌ
+================================================================================
+
+✅ 8 Section:
+   1. Hero - Fullscreen intro với animations
+   2. About - Giới thiệu công ty + 4 features
+   3. Services - 6 dịch vụ + 6 sản phẩm + dịch vụ mở rộng
+   4. Stats - Thống kê với animated counters
+   5. Vision/Mission/Values - Tầm nhìn + 4 sứ mệnh + 5 giá trị
+   6. Timeline - Quá trình phát triển (5 events)
+   7. Contact - Form liên hệ + 3 phương thức
+   8. Footer - Footer chuyên nghiệp
+
+✅ Tính năng:
+   - Loading animation (auto disappear 2 giây)
+   - Scroll to top button
+   - Animated counters
+   - Timeline với status
+   - Contact form
+   - Smooth scrolling
+   - Dark mode
+   - Fully responsive
+
+✅ Technology:
+   - Next.js 14
+   - React 18
+   - TypeScript
+   - TailwindCSS
+   - Framer Motion (animations)
+   - Lucide React (icons)
+
+================================================================================
+7. CẤU TRÚC PROJECT
+================================================================================
+
+TUETINGROUP/
+├── app/
+│   ├── components/           (13 React components)
+│   ├── layout.tsx            (Root layout)
+│   ├── page.tsx              (Main page)
+│   └── globals.css           (Global styles)
+├── public/
+│   └── manifest.json
+├── package.json              (Dependencies)
+├── tailwind.config.ts        (Colors & design)
+├── tsconfig.json             (TypeScript config)
+├── next.config.js            (Next.js config)
+├── README.md                 (Full documentation)
+├── SETUP.md                  (Setup guide)
+├── QUICK_START.md            (5 min guide)
+├── START_HERE.md             (Getting started)
+├── PROJECT_SUMMARY.md        (Overview)
+├── SUMMARY.txt               (Summary)
+└── .gitignore, .env.example
+
+================================================================================
+8. TROUBLESHOOTING
+================================================================================
+
+❌ "npm command not found"
+→ Node.js chưa cài hoặc không có trong PATH
+→ Giải pháp: Cài lại Node.js từ nodejs.org, restart máy
+
+❌ Port 3000 đã được sử dụng
+→ Giải pháp: npm run dev -- -p 3001
+
+❌ CSS không load đúng
+→ Giải pháp: 
+   1. Nhấn Ctrl+C để stop server
+   2. Chạy lại: npm run dev
+
+❌ "Module not found"
+→ Giải pháp: npm install (cài lại)
+
+================================================================================
+9. NEXT STEPS
+================================================================================
+
+1. ✅ Cài Node.js
+2. ✅ npm install
+3. ✅ npm run dev
+4. ✅ Truy cập http://localhost:3000
+5. ✅ Xem website load
+6. ✅ Tùy chỉnh content
+7. ✅ Đổi màu sắc
+8. ✅ Deploy lên Vercel
+
+================================================================================
+10. LIÊN HỆ & THÔNG TIN
+================================================================================
+
+Công ty: Công ty Cổ phần Tuệ Tín Group
+Tên quốc tế: TUE TIN GROUP JOINT STOCK COMPANY
+Mã số thuế: 5702167626
+Địa chỉ: Số 6, ngõ 1, phố Độc Lập, Phường Móng Cái 2, Tỉnh Quảng Ninh
+Người đại diện: HOÀNG THỊ NHUNG
+Email: contact@tuetingroup.vn
+Hotline: 1900 XXXX
+
+================================================================================
+
+✅ HOÀN THÀNH!
+
+Mọi thứ đã sẵn sàng. Chỉ cần:
+
+1. npm install
+2. npm run dev
+3. Truy cập http://localhost:3000
+
+Enjoy! 🎉
+
+================================================================================
