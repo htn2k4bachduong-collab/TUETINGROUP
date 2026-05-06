@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ArrowRight, Sparkles } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import Container from './Container'
 
 export default function HeroSection() {
@@ -58,17 +58,15 @@ export default function HeroSection() {
           animate="visible"
           className="max-w-4xl mx-auto text-center"
         >
-          {/* Badge */}
-          <motion.div variants={itemVariants} className="mb-6 flex justify-center">
-            <div className="glass px-6 py-3 rounded-full flex items-center gap-2 w-fit">
-              <Sparkles className="w-4 h-4 text-accent-400" />
-              <span className="text-sm font-semibold text-accent-400">
-                Giải pháp thương mại hiện đại
-              </span>
+          <motion.div variants={itemVariants} className="mb-8 flex flex-col items-center justify-center">
+            <div className="w-80 h-80 rounded-full overflow-hidden bg-white/10 border border-white/10 shadow-glow-primary mb-4 flex items-center justify-center">
+              <img src="/images/logo1.png" alt="TTG Logo" className="max-w-[80%] max-h-[80%] object-contain object-center" width="320" height="320" />
             </div>
+            <motion.p variants={itemVariants} className="text-sm uppercase tracking-[0.4em] text-primary-400 font-semibold">
+              Thương mại toàn diện
+            </motion.p>
           </motion.div>
 
-          {/* Main heading */}
           <motion.h1 variants={itemVariants} className="heading-xl mb-6 gradient-text">
             Kiến tạo giá trị bằng sự tận tâm, phát triển bền vững bằng uy tín
           </motion.h1>
@@ -110,32 +108,6 @@ export default function HeroSection() {
             </button>
           </motion.div>
 
-          {/* Floating elements */}
-          <motion.div
-            variants={itemVariants}
-            className="relative h-72 md:h-96 mt-16"
-          >
-            <div className="absolute inset-0 glass rounded-2xl overflow-hidden">
-              <motion.div
-                animate={{ y: [0, -10, 0] }}
-                transition={{ duration: 4, repeat: Infinity }}
-                className="w-full h-full bg-gradient-to-br from-primary-500/10 to-secondary-500/10
-                           flex items-center justify-center"
-              >
-                <div className="text-center">
-                  <motion.div
-                    animate={{ scale: [1, 1.05, 1] }}
-                    transition={{ duration: 3, repeat: Infinity }}
-                    className="w-32 h-32 rounded-full bg-gradient-to-br from-primary-500 to-secondary-500
-                               flex items-center justify-center mx-auto mb-4 shadow-glow-primary"
-                  >
-                    <span className="text-4xl font-bold text-white">TTG</span>
-                  </motion.div>
-                  <p className="text-muted text-sm">Thương mại toàn diện</p>
-                </div>
-              </motion.div>
-            </div>
-          </motion.div>
         </motion.div>
       </Container>
 

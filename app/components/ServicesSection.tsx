@@ -144,34 +144,6 @@ export default function ServicesSection() {
           </div>
         </FadeIn>
 
-        {/* Extended services */}
-        <FadeIn>
-          <div className="glass p-10 rounded-2xl">
-            <h3 className="heading-md text-2xl mb-8">Dịch Vụ & Hoạt Động Mở Rộng</h3>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {[
-                { title: 'Logistics & Vận Chuyển', desc: 'Hệ thống vận chuyển toàn quốc hiệu quả' },
-                { title: 'Hỗ Trợ Kinh Doanh', desc: 'Tư vấn chiến lược và hỗ trợ phát triển' },
-                { title: 'Thiết Kế Chuyên Dụng', desc: 'Dịch vụ thiết kế sản phẩm đa dạng' },
-                { title: 'Du Lịch & Lưu Trú', desc: 'Dịch vụ du lịch và cung cấp lưu trú' },
-                { title: 'Kinh Doanh BĐS', desc: 'Tư vấn và kinh doanh bất động sản' },
-                { title: 'Môi Giới Hàng Hóa', desc: 'Hoạt động đại lý thương mại và môi giới' },
-              ].map((service, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, x: -10 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.5, delay: index * 0.05 }}
-                  viewport={{ once: true }}
-                  className="border-l-2 border-primary-500 pl-4 py-2 hover:border-accent-500 transition-colors"
-                >
-                  <h4 className="font-semibold text-slate-100 mb-1">{service.title}</h4>
-                  <p className="text-muted text-sm">{service.desc}</p>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </FadeIn>
       </Container>
     </Section>
   )

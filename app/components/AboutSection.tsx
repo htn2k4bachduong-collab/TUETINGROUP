@@ -63,9 +63,9 @@ export default function AboutSection() {
                       transition={{ duration: 20, repeat: Infinity, ease: 'linear' }}
                       className="inline-block mb-4"
                     >
-                      <div className="w-24 h-24 rounded-full bg-gradient-to-r from-primary-500 to-secondary-500
-                                    flex items-center justify-center shadow-glow-primary">
-                        <span className="text-3xl font-bold text-white">TTG</span>
+                      <div className="w-40 h-40 rounded-full bg-gradient-to-r from-primary-500 to-secondary-500
+                                    flex items-center justify-center shadow-glow-primary overflow-hidden">
+                        <img src="/images/logo2.png" alt="TTG Logo" className="w-40 h-40 object-contain" width="160" height="160" />
                       </div>
                     </motion.div>
                     <p className="text-muted">Thương mại - Phân phối - Logistics</p>

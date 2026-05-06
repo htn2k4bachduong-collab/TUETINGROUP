@@ -31,7 +31,7 @@ export default function LoadingScreen() {
               transition={{ duration: 1.5, repeat: Infinity }}
               className="absolute inset-0 flex items-center justify-center"
             >
-              <span className="text-2xl font-bold gradient-text">TTG</span>
+              <img src="/images/logo.png" alt="TTG Logo" className="w-14 h-14 object-contain" />
             </motion.div>
           </div>
         </motion.div>
